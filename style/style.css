@@ -1,0 +1,26 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: var(--cor2);
+}
+
+:root{
+
+    --cor1: #f7f5f5;
+    --cor2: #dadada;
+    --cor3: #b6b5b6;
+    --cor4: #919191;
+    --cor5: #6c6c6c;
+}
+
+div.teste{
+    background-color: var(--cor3);
+    margin: auto;
+    width: 80vw;
+    height: 100vh;
+    border: 1px solid var(--cor3);
+    box-shadow: 1px 1px 15px var(--cor1);
+}
